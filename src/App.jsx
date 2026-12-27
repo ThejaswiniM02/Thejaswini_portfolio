@@ -154,7 +154,7 @@ function Cursor() {
   const label = useRef(null)
 
   useEffect(() => {
-    const fine = window.matchMedia('(pointer: fine)').matches
+    const fine = window.matchMedia('(pointer: fine) and (min-width: 701px)').matches
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (!fine || reduce) return
 
